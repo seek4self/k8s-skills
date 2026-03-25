@@ -31,7 +31,17 @@ Kubernetes YAML 验证器，检查资源清单的正确性和最佳实践。
 - 安全最佳实践检查
 - CRD 支持
 
-### 4. dockerfile-generator
+### 4. k8s-status-monitor
+Kubernetes 服务状态监控技能，查看 Pod、Deployment、Service 的详细状态和资源使用情况。
+
+**功能：**
+- Pod 状态查看（运行状态、容器状态、重启次数）
+- 资源使用监控（CPU、内存）
+- Deployment 状态查看（副本分布、滚动更新进度）
+- Service 状态查看（端点、后端 Pod）
+- 命名空间整体概览
+
+### 5. dockerfile-generator
 Dockerfile 生成器，为多语言应用生成优化的 Dockerfile。
 
 **功能：**
@@ -40,7 +50,7 @@ Dockerfile 生成器，为多语言应用生成优化的 Dockerfile。
 - 安全加固
 - 最佳实践应用
 
-### 5. dockerfile-validator
+### 6. dockerfile-validator
 Dockerfile 验证器，检查 Dockerfile 的质量和安全性。
 
 **功能：**
